@@ -6,8 +6,8 @@ _**Please bear with us as we migrate from our private Trac to Github.**_
 
 * [X] migrate tickets (with Github's help)
 * [ ] push feature branches to Github
-* [ ] update mirroring and build scripts on vgc to use Github
-* [ ] everyone should use Github as the main remote
+* [X] update mirroring and build scripts on vgc to use Github
+* [X] everyone should use Github as the main remote
 * [ ] add hook on Github to send email on push
 * [ ] move the wiki pages to Github
 
