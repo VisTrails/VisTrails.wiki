@@ -12,4 +12,6 @@ Take a close look at everything tagged [question](https://github.com/VisTrails/V
 
 Try and follow [PEP8](http://legacy.python.org/dev/peps/pep-0008/) guidelines for code style and do not leave trailing whitespace. I know most of the code is not conform right now, but new code can be!
 
+You should probably enable the debugger, it is awesome. Option `developerDebugger` in the expert configuration.
+
 Oh, and check out [[SourceTreeOverview]].
