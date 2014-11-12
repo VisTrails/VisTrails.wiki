@@ -14,13 +14,17 @@ This directory contains the documentation for the project: the users' guide and 
 
 This contains all the standard examples distributed with VisTrails (.vt or .xml files, and .py scripts for the API).
 
+# examples-internal
+
+This contains old and broken examples that may still be useful, but is not good examples in its current form.
+
 # extensions
 
 Wrappers allowing the use of VisTrails as an extension for another tool: LaTeX, web server or mediawiki.
 
 # scripts
 
-?
+This directory contains scripts for automating tasks involving vistrails
 
 ## scripts/dist
 
@@ -49,10 +53,6 @@ This package contains the schema definitions, the associated tools, and the auto
 ## gui
 
 This contains the GUI of VisTrails, that enables the user to edit and run workflows interactively. It uses PyQt4.
-
-## index
-
-?
 
 ## packages
 
