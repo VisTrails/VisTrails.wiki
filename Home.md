@@ -1,16 +1,5 @@
 Welcome to the VisTrails wiki!
 
-_**Please bear with us as we migrate from our private Trac to Github.**_
-
-# Migration progress
-
-* [X] migrate tickets (with Github's help)
-* [X] push feature branches to Github
-* [X] update mirroring and build scripts on vgc to use Github
-* [X] everyone should use Github as the main remote
-* [X] add hook on Github to send email on push
-* [ ] move the wiki pages to Github
-
 # Links
 
 * Weekly development meeting notes: ​http://vistrails.org/index.php/Development
